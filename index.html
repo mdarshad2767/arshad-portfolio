@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammad Arshad Siddiqui — Portfolio</title>
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Custom Cursor & Ambient Spotlight -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="spotlight" id="spotlight"></div>
+
+  <!-- Porsche-style Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Cinematic Background Image Layer (replace assets/images/bg.jpg anytime) -->
+  <div class="hero-bg" id="heroBg"></div>
+
+  <!-- 3D WebGL Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <a href="#hero" class="logo">Mohammad Arshad Siddiqui<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Stack</a>
+      <a href="#projects">Work</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">DEVELOPER &amp; MCA CANDIDATE — BENGALURU, IN</p>
+      <h1 class="hero-title">
+        Classic Craft.<br />
+        <em>Modern Dimension.</em>
+      </h1>
+      <p class="hero-subtitle">
+        I am <strong>Mohammad Arshad Siddiqui</strong>, building full-stack web
+        applications, AI-driven tools, and resilient systems with clean
+        architecture and thoughtful interfaces.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Selected Work</a>
+        <a href="assets/resume.pdf" class="btn btn-outline" download="Mohammad_Arshad_Siddiqui_Resume.pdf">
+  Download Resume
+</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">01</span>
+        <h2>About</h2>
+      </div>
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p class="lead">
+            Bridging software engineering fundamentals with modern web, mobile,
+            and DevOps workflows.
+          </p>
+          <p>
+            Currently pursuing my <strong>Master of Computer Applications (MCA)</strong>
+            at REVA University, Bengaluru, after graduating with a BCA from JAIN
+            College of Belagavi (80.18% / 8.26 CGPA). Alongside academics, I have
+            completed two cybersecurity internships and actively manage technical
+            operations and cloud infrastructure.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card tilt-card">
+            <span class="stat-num">8.72</span>
+            <span class="stat-label">Latest MCA SGPA</span>
+          </div>
+          <div class="stat-card tilt-card">
+            <span class="stat-num">6+</span>
+            <span class="stat-label">Built Projects</span>
+          </div>
+          <div class="stat-card tilt-card">
+            <span class="stat-num">02</span>
+            <span class="stat-label">Cybersecurity Internships</span>
+          </div>
+          <div class="stat-card tilt-card">
+            <span class="stat-num">2027</span>
+            <span class="stat-label">Graduating Cohort</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills / Stack Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">02</span>
+        <h2>Technical Stack</h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-group tilt-card">
+          <h3>Languages &amp; Web</h3>
+          <div class="tags">
+            <span>Python</span>
+            <span>JavaScript</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Bootstrap</span>
+            <span>SQL</span>
+          </div>
+        </div>
+        <div class="skill-group tilt-card">
+          <h3>Backend &amp; Databases</h3>
+          <div class="tags">
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>MySQL</span>
+            <span>SQLite</span>
+            <span>REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-group tilt-card">
+          <h3>DevOps &amp; Systems</h3>
+          <div class="tags">
+            <span>Linux (Ubuntu)</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Jenkins</span>
+            <span>Cloudflare DNS</span>
+            <span>Git &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">03</span>
+        <h2>Selected Work</h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI &amp; Mobile</button>
+        <button class="filter-btn" data-filter="web">Full-Stack Web</button>
+        <button class="filter-btn" data-filter="systems">Systems</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article
+          class="project-card tilt-card reveal"
+          data-category="ai"
+          data-title="NutriSnap"
+          data-tech="Kotlin · Jetpack Compose · GPT-4o-mini Vision · SQLCipher"
+          data-desc="An Android dietary intake and macronutrient estimation app powered by vision AI with an AES-256 SQLCipher-encrypted Room Database for secure local storage."
+          data-link="https://github.com/"
+        >
+          <div class="project-meta">
+            <span>AI &amp; Mobile</span>
+            <span>2026</span>
+          </div>
+          <h3>NutriSnap</h3>
+          <p>Vision-powered dietary and macro tracking Android app with encrypted local storage.</p>
+          <button class="card-link">View Details &rarr;</button>
+        </article>
+
+        <article
+          class="project-card tilt-card reveal"
+          data-category="web"
+          data-title="Unified Wealth Console"
+          data-tech="Node.js · Express · SQLite"
+          data-desc="A desktop financial portfolio tracker designed to consolidate investments, asset allocations, and performance insights inside a lightweight Node.js & SQLite interface."
+          data-link="https://github.com/"
+        >
+          <div class="project-meta">
+            <span>Full-Stack Web</span>
+            <span>2026</span>
+          </div>
+          <h3>Unified Wealth Console</h3>
+          <p>Consolidated portfolio tracker built with Node.js, Express, and SQLite.</p>
+          <button class="card-link">View Details &rarr;</button>
+        </article>
+
+        <article
+          class="project-card tilt-card reveal"
+          data-category="ai"
+          data-title="AI Powered Job Matching Platform"
+          data-tech="Python · MySQL · HTML/CSS · JavaScript · Bootstrap"
+          data-desc="Matches candidate profiles and technical skills against job listings using intelligent scoring logic backed by a relational MySQL database."
+          data-link="https://github.com/"
+        >
+          <div class="project-meta">
+            <span>AI &amp; Web</span>
+            <span>2026</span>
+          </div>
+          <h3>AI Job Matching Platform</h3>
+          <p>Skill-based candidate matching engine built with Python, MySQL, and Bootstrap.</p>
+          <button class="card-link">View Details &rarr;</button>
+        </article>
+
+        <article
+          class="project-card tilt-card reveal"
+          data-category="systems"
+          data-title="Android HID Extraction Rig"
+          data-tech="Raspberry Pi Pico · USB HID · scrcpy"
+          data-desc="Final-year MCA architecture designed to unlock and extract data from Android devices with broken displays and disabled USB debugging via scripted HID keystroke injection."
+          data-link="https://github.com/"
+        >
+          <div class="project-meta">
+            <span>Systems &amp; Security</span>
+            <span>2026–2027</span>
+          </div>
+          <h3>Android HID Extraction Rig</h3>
+          <p>Hardware-assisted keystroke injection architecture for damaged Android recovery.</p>
+          <button class="card-link">View Details &rarr;</button>
+        </article>
+
+        <article
+          class="project-card tilt-card reveal"
+          data-category="web"
+          data-title="Locate Mate"
+          data-tech="Full-Stack Web · Database Design"
+          data-desc="Minor project application that tracks the physical storage locations and movement history of important documents and everyday household items."
+          data-link="https://github.com/"
+        >
+          <div class="project-meta">
+            <span>Web App</span>
+            <span>2026</span>
+          </div>
+          <h3>Locate Mate</h3>
+          <p>Physical document and household item tracker with movement history logs.</p>
+          <button class="card-link">View Details &rarr;</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-num">04</span>
+        <h2>Get in Touch</h2>
+      </div>
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <p class="lead">Open to software engineering, AI, and DevOps opportunities in Bengaluru and beyond.</p>
+          <ul class="contact-links">
+            <li><span>Email</span> <a href="mailto:mdarshadsiddiqui2767@gmail.com">mdarshadsiddiqui2767@gmail.com</a></li>
+            <li><span>GitHub</span> <a href="https://github.com/mdarshad2767" target="_blank" rel="noopener">github.com/mdarshad2767</a></li>
+            <li><span>LinkedIn</span> <a href="https://linkedin.com/in/mdarshad2767" target="_blank" rel="noopener">linkedin.com/in/mdarshad2767</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form tilt-card" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@domain.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Tell me about the project or role..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2027</span> Mohammad Arshad Siddiqui. Crafted with classic precision.</p>
+      <a href="#hero" class="back-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <p class="modal-tech" id="modalTech"></p>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <a href="#" id="modalLink" class="btn btn-primary" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Scripts (Order matters: Three.js before three-scene.js) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
